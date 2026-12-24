@@ -1,26 +1,150 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Virtual Room with A-Frame</title>
+  <title>Virtual Interior Room</title>
   <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
 </head>
 <body>
-  <a-scene background="color: #727C58">
-    <a-box position="0 -0.05 -2" width="5" height="0.1" depth="4" color="#D8C2A8"></a-box>
-    <a-box position="0 1.5 -4" width="5" height="3" depth="0.1" color="#E7DFD2"></a-box>
-    <a-box position="-2.5 1.5 -2" width="0.1" height="3" depth="4" color="#D2BDA3"></a-box>
-    <a-box position="2.5 1.5 -2" width="0.1" height="3" depth="4" color="#D2BDA3"></a-box>
-    <a-entity id="chair" position="0 0 -2">
-      <a-box position="0 0.5 0" width="1" height="0.1" depth="1" color="#727C58"></a-box>
-      <a-box position="0 1 -0.45" width="1" height="1" depth="0.1" color="#727C58"></a-box>
-      <a-box position="-0.4 0.25 -0.4" width="0.1" height="0.5" depth="0.1" color="#D2BDA3"></a-box>
-      <a-box position="0.4 0.25 -0.4" width="0.1" height="0.5" depth="0.1" color="#D2BDA3"></a-box>
-      <a-box position="-0.4 0.25 0.4" width="0.1" height="0.5" depth="0.1" color="#D2BDA3"></a-box>
-      <a-box position="0.4 0.25 0.4" width="0.1" height="0.5" depth="0.1" color="#D2BDA3"></a-box>
+  <a-scene background="color: #D9E8F0">
+
+    <!-- Floor -->
+    <a-box position="0 -0.05 -2"
+      width="5" height="0.1" depth="4"
+      color="#8B6B4A">
+    </a-box>
+
+    <!-- Back Wall -->
+    <a-box position="0 1.5 -4"
+      width="5" height="3" depth="0.1"
+      color="#BFD8C1">
+    </a-box>
+
+    <!-- Left Wall -->
+    <a-box position="-2.5 1.5 -2"
+      width="0.1" height="3" depth="4"
+      color="#BFD8C1">
+    </a-box>
+
+    <!-- Right Wall -->
+    <a-box position="2.5 1.5 -2"
+      width="0.1" height="3" depth="4"
+      color="#BFD8C1">
+    </a-box>
+
+    <!-- Rug -->
+    <a-box position="0.4 0.01 -2"
+      width="2.4" height="0.02" depth="1.8"
+      color="#E7D8C9">
+    </a-box>
+
+    <!-- Chair -->
+    <a-entity id="chair" position="1 0 -2">
+
+      <a-box position="0 0.5 0"
+        width="1" height="0.1" depth="1"
+        color="#D9C2A3">
+      </a-box>
+
+      <a-box position="0 1 -0.45"
+        width="1" height="1" depth="0.1"
+        color="#D9C2A3">
+      </a-box>
+
+      <a-box position="-0.4 0.25 -0.4"
+        width="0.1" height="0.5" depth="0.1"
+        color="#B89B7A">
+      </a-box>
+
+      <a-box position="0.4 0.25 -0.4"
+        width="0.1" height="0.5" depth="0.1"
+        color="#B89B7A">
+      </a-box>
+
+      <a-box position="-0.4 0.25 0.4"
+        width="0.1" height="0.5" depth="0.1"
+        color="#B89B7A">
+      </a-box>
+
+      <a-box position="0.4 0.25 0.4"
+        width="0.1" height="0.5" depth="0.1"
+        color="#B89B7A">
+      </a-box>
+
     </a-entity>
-    <a-camera position="0 1.6 0" look-controls wasd-controls="acceleration: 18"></a-camera>
+
+    <!-- Round Side Table -->
+    <a-entity id="sideTable" position="-0.1 0 -2">
+
+      <!-- Wooden Tabletop -->
+      <a-cylinder position="0 0.55 0"
+        radius="0.35" height="0.06"
+        color="#A67C52">
+      </a-cylinder>
+
+      <!-- Central Support -->
+      <a-cylinder position="0 0.285 0"
+        radius="0.055" height="0.49"
+        color="#604632">
+      </a-cylinder>
+
+      <!-- Table Base -->
+      <a-cylinder position="0 0.02 0"
+        radius="0.24" height="0.04"
+        color="#604632">
+      </a-cylinder>
+
+    </a-entity>
+
+    <!-- Abstract Artwork on Right Wall -->
+    <a-entity id="artwork"
+      position="2.42 1.75 -2"
+      rotation="0 -90 0">
+
+      <!-- Wooden Frame -->
+      <a-box width="0.94" height="1.14"
+        depth="0.04" color="#604632">
+      </a-box>
+
+      <!-- Canvas -->
+      <a-plane position="0 0 0.025"
+        width="0.86" height="1.06"
+        color="#F2E8D8">
+      </a-plane>
+
+      <!-- Terracotta Circle -->
+      <a-circle position="-0.12 0.19 0.03"
+        radius="0.22" color="#C36858">
+      </a-circle>
+
+      <!-- Sage Green Shape -->
+      <a-plane position="0.13 -0.16 0.032"
+        width="0.34" height="0.48"
+        rotation="0 0 25"
+        color="#8FAE95">
+      </a-plane>
+
+      <!-- Golden Shape -->
+      <a-circle position="-0.15 -0.24 0.034"
+        radius="0.14" color="#C8A16B">
+      </a-circle>
+
+      <!-- Dark Accent -->
+      <a-plane position="0.21 0.21 0.036"
+        width="0.06" height="0.38"
+        rotation="0 0 -35"
+        color="#453D35">
+      </a-plane>
+
+    </a-entity>
+
+    <!-- Camera -->
+    <a-camera position="0 1.6 0"
+      look-controls
+      wasd-controls="acceleration: 18">
+    </a-camera>
+
   </a-scene>
 </body>
 </html>
